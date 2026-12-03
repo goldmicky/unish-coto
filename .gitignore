@@ -16,3 +16,16 @@ node_modules/
 key.properties
 google-services.json
 firebase_options.dart
+
+# Entornos y cachés locales de Python
+/.venv/
+/venv/
+*.pyo
+.pytest_cache/
+
+# Claves y archivos locales de herramientas
+*.pem
+*.key
+*.ppk
+.DS_Store
+Thumbs.db
