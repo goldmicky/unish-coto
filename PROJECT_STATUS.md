@@ -13,3 +13,9 @@ Auditoría del 2 de diciembre de 2026. El punto de partida local y la rama `main
 | Datos y secretos | La búsqueda por nombres y patrones comunes en los archivos y el historial del proyecto no detectó credenciales. La dirección de soporte es pública. Las credenciales de Git se gestionan fuera del repositorio. |
 
 La copia definitiva usa el remoto existente. Esta auditoría se centra en la reproducción y ejecución locales. Las instrucciones de GitHub Pages figuran en el README.
+
+## Verificación de cierre del 2 de diciembre de 2026
+
+- La carpeta operativa está en `D:\DEV\Projects\unish-coto-web`. El commit `dae4dfa` se publicó en `main` del repositorio existente, cuya visibilidad pública se confirmó.
+- Se revisó en Brave la presentación de Inicio, Privacidad y Soporte. Las tres páginas y los diez recursos respondieron por HTTPS con HTTP 200 y contenido idéntico al registrado en Git. La configuración de GitHub Pages se mantuvo.
+- Se revisaron los cinco archivos de `.local/`. Contenían respuestas históricas de GitHub Pages, resultados HTTP, hashes de archivos versionados y un script auxiliar de verificación. Su contenido es reproducible y no es necesario para generar, publicar ni mantener el sitio.
